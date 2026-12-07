@@ -13,7 +13,7 @@
     <dependency>
       <groupId>de.arbeitsagentur.opdt</groupId>
       <artifactId>keycloak-extension-oid4vp</artifactId>
-      <version>0.18.0</version>
+      <version>0.18.1</version>
     </dependency>
   </dependencies>
 
