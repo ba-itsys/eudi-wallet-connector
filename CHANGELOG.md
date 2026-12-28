@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.23](https://github.com/ba-itsys/eudi-wallet-connector/compare/v0.1.22...v0.1.23) (2026-12-28)
+
+
+### Dependencies
+
+* **deps:** bump de.arbeitsagentur.opdt:keycloak-extension-oid4vp ([009e077](https://github.com/ba-itsys/eudi-wallet-connector/commit/009e0779f0f63afac4166570db880a2347ceac07))
+* **deps:** bump github.com/eudi-dev/eudi-dev/v3 in /tools ([192dbce](https://github.com/ba-itsys/eudi-wallet-connector/commit/192dbce5a6030a92bfeabe46a24f0b2669b7a88a))
+
 ## [0.1.22](https://github.com/ba-itsys/eudi-wallet-connector/compare/v0.1.21...v0.1.22) (2026-12-21)
 
 
